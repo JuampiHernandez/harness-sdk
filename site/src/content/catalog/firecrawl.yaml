@@ -1,0 +1,9 @@
+name: Firecrawl
+description: Search the web, scrape pages into clean Markdown and crawl or map whole sites from Strands agents.
+integrationType: tool
+maintainedBy: partner
+languages:
+  python: {}
+github: https://github.com/firecrawl/firecrawl-mcp-server
+docsUrl: https://docs.firecrawl.dev/integrations/strands
+addedDate: 2026-12-04
